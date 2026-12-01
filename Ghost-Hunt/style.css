@@ -4,11 +4,23 @@ html{
   width:100%;
 }
 
+body {
+  text-align:center;
+}
+
 #project {
   width:60%;
   padding:20px;
   text-align:center;
   margin:auto;
+}
+
+#project ul {
+  text-align:left;
+}
+
+#project ul li {
+  margin-left:0;
 }
 
 #set img {
@@ -24,6 +36,7 @@ html{
   border:solid;
   border-color:purple;
   background-image:url(images/newstardew.png);
+  margin:auto;
 }
 
 /* ghosts */
@@ -31,6 +44,7 @@ html{
     /* people */
     #stardew1, #stardew2, #stardew3, #stardew4, #stardew5 {
       visibility:visible;
+      opacity:1;
     
     }
     /* ghosts */
